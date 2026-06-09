@@ -4,7 +4,7 @@
    ======================================== */
 
 /* --- Google Fonts --- */
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Noto+Serif+SC:wght@300;400;500;600;700&family=Ma+Shan+Zheng&display=swap');
+
 
 /* --- Design Tokens --- */
 :root {
@@ -1424,3 +1424,11 @@ img {
     grid-template-columns: 1fr;
   }
 }
+
+/* Deployment fallback: keep content visible without third-party animation libraries. */
+.nav, .hero-name, .hero-tagline, .hero-scroll, .hero-bg-img, .hero-gradient, .reveal {
+  opacity: 1 !important;
+  transform: none !important;
+  filter: none !important;
+}
+.mist { display: none !important; }
